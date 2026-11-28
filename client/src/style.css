@@ -140,3 +140,4 @@ code { font-family: ui-monospace, Menlo, monospace; font-size: 12px; background:
   .tasks-layout, .profile-layout { grid-template-columns: 1fr; }
   .top { flex-wrap: wrap; }
 }
+.storage td:nth-child(-n + 2) { white-space: nowrap; }
